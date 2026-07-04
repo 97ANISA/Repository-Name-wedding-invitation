@@ -1,5 +1,5 @@
-import { ReactNode } from "react";
 import clsx from "clsx";
+import { ReactNode } from "react";
 
 interface Props {
   children: ReactNode;
@@ -13,7 +13,7 @@ export default function Card({
   return (
     <div
       className={clsx(
-        "rounded-[40px] bg-white p-10 shadow-xl",
+        "rounded-[32px] border border-white/60 bg-white/80 p-10 shadow-[0_20px_60px_rgba(0,0,0,.08)] backdrop-blur-md transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_25px_80px_rgba(0,0,0,.12)]",
         className
       )}
     >

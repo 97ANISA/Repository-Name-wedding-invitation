@@ -30,7 +30,10 @@ const stories = [
 
 export default function Story() {
   return (
-    <section className="bg-white py-28">
+    <section
+  id="story"
+  className="bg-white py-28"
+>
       <Container>
 
         <SectionTitle

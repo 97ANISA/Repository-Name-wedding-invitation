@@ -1,5 +1,11 @@
 "use client";
 
+import MusicPlayer from "@/components/music/MusicPlayer";
+import FlowerPetals from "@/components/effects/FlowerPetals";
+import BottomNav from "@/components/navigation/BottomNav";
+
+import { useInvitation } from "@/contexts/InvitationContext";
+
 import Cover from "@/sections/Cover/Cover";
 import Hero from "@/sections/Hero/Hero";
 import Countdown from "@/sections/Countdown/Countdown";
@@ -7,7 +13,10 @@ import Quote from "@/sections/Quote/Quote";
 import Couple from "@/sections/Couple/Couple";
 import Story from "@/sections/Story/Story";
 import Event from "@/sections/Event/Event";
-import { useInvitation } from "@/contexts/InvitationContext";
+import Gallery from "@/sections/Gallery/Gallery";
+import Gift from "@/sections/Gift/Gift";
+import RSVP from "@/sections/RSVP/RSVP";
+import Wishes from "@/sections/Wishes/Wishes";
 
 export default function Home() {
   const { opened } = useInvitation();
@@ -18,12 +27,21 @@ export default function Home() {
 
   return (
     <main>
+      <MusicPlayer />
+      <FlowerPetals />
+
       <Hero />
       <Countdown />
       <Quote />
       <Couple />
       <Story />
       <Event />
+      <Gallery />
+      <Gift />
+      <RSVP />
+      <Wishes />
+
+      <BottomNav />
     </main>
   );
 }

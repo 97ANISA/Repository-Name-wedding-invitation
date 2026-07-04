@@ -1,9 +1,9 @@
 export const wedding = {
   groom: {
-    fullName: "Sadewa Bhumisara",
-    nickname: "Sadewa",
-    father: "Bapak Ahmad",
-    mother: "Ibu Ratna",
+    fullName: "Mahameru Bataranaya",
+    nickname: "Meru",
+    father: "Bapak Jemian Prasetyo Wibisana",
+    mother: "Ibu Livia Arselia",
   },
 
   bride: {
@@ -16,11 +16,21 @@ export const wedding = {
   guest: "Bapak / Ibu / Saudara",
 
   event: {
-    date: "12 Desember 2026",
-    time: "09.00 WIB",
-    venue: "Jakarta",
-    address: "",
-    maps: "",
+    akad: {
+      date: "Sabtu, 12 Desember 2026",
+      time: "09.00 WIB",
+      venue: "Masjid Istiqlal",
+      city: "Jakarta",
+      maps: "https://maps.app.goo.gl/xxxxxxxx",
+    },
+
+    reception: {
+      date: "Sabtu, 12 Desember 2026",
+      time: "11.00 WIB",
+      venue: "Ballroom Nusantara",
+      city: "Jakarta",
+      maps: "https://maps.app.goo.gl/yyyyyyyy",
+    },
   },
 
   gallery: [],

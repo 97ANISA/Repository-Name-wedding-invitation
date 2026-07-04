@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Cormorant_Garamond, Poppins } from "next/font/google";
 import "./globals.css";
 import { InvitationProvider } from "@/contexts/InvitationContext";
+import { MusicProvider } from "@/contexts/MusicContext";
 
 const headingFont = Cormorant_Garamond({
   subsets: ["latin"],
@@ -31,9 +32,11 @@ export default function RootLayout({
       className={`${headingFont.variable} ${bodyFont.variable}`}
     >
       <body>
-    <InvitationProvider>
-        {children}
-    </InvitationProvider>
+  <InvitationProvider>
+    <MusicProvider>
+      {children}
+    </MusicProvider>
+  </InvitationProvider>
 </body>
     </html>
   );

@@ -53,7 +53,9 @@ export default function Countdown() {
   );
 
   return (
-    <section className="bg-[#F8F6F2] py-24">
+    <section
+  id="countdown"
+>
       <Container>
 
         <div className="text-center">
