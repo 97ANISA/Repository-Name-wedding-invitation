@@ -6,7 +6,7 @@ export default function Quote() {
     <section className="bg-white py-24">
       <Container>
         <div className="mx-auto max-w-3xl text-center">
-          <div className="mb-8 text-6xl">
+          <div className="mb-8 text-4xl">
             ﷽
           </div>
 

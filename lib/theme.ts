@@ -1,16 +1,22 @@
-export const theme = {
-  colors: {
+export const themes = {
+  sage: {
     primary: "#8A9A5B",
-    secondary: "#F8F6F2",
-    accent: "#D4AF37",
+    secondary: "#D4AF37",
+    background: "#F8F6F2",
     text: "#2F2F2F",
-    muted: "#6B7280",
-    white: "#FFFFFF",
   },
 
-  radius: {
-    lg: "24px",
-    xl: "40px",
-    full: "999px",
+  maroon: {
+    primary: "#7A2030",
+    secondary: "#D4AF37",
+    background: "#FCF8F8",
+    text: "#351515",
+  },
+
+  blackGold: {
+    primary: "#D4AF37",
+    secondary: "#FFFFFF",
+    background: "#111111",
+    text: "#FFFFFF",
   },
 };

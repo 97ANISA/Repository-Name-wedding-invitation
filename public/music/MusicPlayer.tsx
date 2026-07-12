@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { useInvitation } from "@/contexts/InvitationContext";
+import { wedding } from "@/data/wedding";
 
 export default function MusicPlayer() {
   const audioRef = useRef<HTMLAudioElement>(null);
@@ -27,7 +28,7 @@ export default function MusicPlayer() {
       ref={audioRef}
       loop
       preload="auto"
-      src="/music/wedding.mp3"
+      src={wedding.music.src}
     />
   );
 }

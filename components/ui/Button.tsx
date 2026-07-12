@@ -1,21 +1,35 @@
-import { ButtonHTMLAttributes } from "react";
-import clsx from "clsx";
+"use client";
 
-interface Props
-  extends ButtonHTMLAttributes<HTMLButtonElement> {}
+import { ButtonHTMLAttributes, ReactNode } from "react";
+
+interface ButtonProps
+  extends ButtonHTMLAttributes<HTMLButtonElement> {
+  children: ReactNode;
+}
 
 export default function Button({
-  className,
   children,
+  className = "",
   ...props
-}: Props) {
+}: ButtonProps) {
   return (
     <button
       {...props}
-      className={clsx(
-        "rounded-full bg-[#8A9A5B] px-8 py-4 text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#6F7E47] hover:shadow-xl",
-        className
-      )}
+      className={`
+        w-full
+        rounded-full
+        bg-[#8A9A5B]
+        py-4
+        text-white
+        font-medium
+        shadow-lg
+        transition-all
+        duration-300
+        hover:scale-[1.02]
+        hover:opacity-90
+        active:scale-[0.98]
+        ${className}
+      `}
     >
       {children}
     </button>

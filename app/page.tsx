@@ -17,6 +17,8 @@ import Gallery from "@/sections/Gallery/Gallery";
 import Gift from "@/sections/Gift/Gift";
 import RSVP from "@/sections/RSVP/RSVP";
 import Wishes from "@/sections/Wishes/Wishes";
+import { wedding } from "@/data/wedding";
+import PhonePreview from "@/components/preview/PhonePreview";
 
 export default function Home() {
   const { opened } = useInvitation();
@@ -25,23 +27,37 @@ export default function Home() {
     return <Cover />;
   }
 
-  return (
+    return (
+  <PhonePreview>
+
     <main>
+
       <MusicPlayer />
+
       <FlowerPetals />
 
       <Hero />
+
       <Countdown />
+
       <Quote />
+
       <Couple />
+
       <Story />
+
       <Event />
-      <Gallery />
-      <Gift />
+
       <RSVP />
+
       <Wishes />
 
+      <Gallery />
+
       <BottomNav />
+
     </main>
-  );
+
+  </PhonePreview>
+);
 }
